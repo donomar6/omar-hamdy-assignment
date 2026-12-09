@@ -1,1 +1,30 @@
-# Retail sales assignment (work in progress)
+Assigment 
+
+for setup install the requirements  file "pip install -r requirements.txt"
+
+Data cleaning and null handling:
+-missing unit pice was handled by using the median price of products using only other products with the sam sku within the same month at other stoes if that critera isnt met the previous year is checked 
+
+-zero units sold was flagged to comply with the "dont invent sales" rules and to comply with any busniess logic of why the sales could be reported as zero 
+
+
+
+insights and observations:
+-a high percentage of revenue was attrbuited to bulk products 
+-spring show as the highest demand
+
+
+Modeling and data preprocessing:
+-rows with the zero flag row was removed 
+-every month in each year is label encoded 
+-one hot encoding was applied for catagerical data
+-train test split was applied chronlogically where test include the last three months of the last year april may and june
+-promotions were excluded due to possible data leakage 
+
+-basline was calculaed using the average
+-used mean absoulte error to compare 
+
+-models are saved in the folder
+
+AI tools: 
+some busniess insights we explained using AI tools 
