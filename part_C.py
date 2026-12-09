@@ -75,3 +75,40 @@ def generate_insights(period, city=None):
 #     period = sys.argv[1]
 #     city = sys.argv[2] if len(sys.argv) > 2 else None
 #     print(json.dumps(generate_insights(period, city), indent=2, default=str))
+
+
+#test cases for testing the function 
+#normal case [case 1]
+#empty case [case 2]
+#city that does not exist [case 3]
+
+def test_generate_insights():
+    # Normal case
+    result1 = generate_insights("2025-02", "HAIL")
+    if len(result1["insights"]) > 0:
+        print("Test case 1 passed")
+    else:
+        print("Test case 1 FAILED")
+
+    # Empty case: a period with no data
+    result2 = generate_insights("2030-01")
+    if result2["insights"] == [] and len(result2["limitations"]) > 0:
+        print("Test case 2 passed")
+    else:
+        print("Test case 2 FAILED")
+
+    # City that does not exist
+    result3 = generate_insights("2023-01", "NonExistentCity")
+    if result3["insights"] == [] and len(result3["limitations"]) > 0:
+        print("Test case 3 passed")
+    else:
+        print("Test case 3 FAILED")
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "test":
+        test_generate_insights()
+    else:
+        period = sys.argv[1]
+        city = sys.argv[2] if len(sys.argv) > 2 else None
+        print(json.dumps(generate_insights(period, city), indent=2, default=str))
