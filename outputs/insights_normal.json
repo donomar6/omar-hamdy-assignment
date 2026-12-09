@@ -1,0 +1,13 @@
+{
+  "period": "2025-02",
+  "insights": [
+    "HAIL generated about 74,899 SAR in revenue in 2025-02.",
+    "Store feedback N001 says: \"Customers asked for smaller bottles after the price increase.\" (anecdotal, not proof of a cause)."
+  ],
+  "limitations": [
+    "Store feedback is unverified and does not prove a cause."
+  ],
+  "source_ids": [
+    "N001"
+  ]
+}
