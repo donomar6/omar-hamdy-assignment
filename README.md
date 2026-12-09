@@ -24,7 +24,12 @@ Modeling and data preprocessing:
 -basline was calculaed using the average
 -used mean absoulte error to compare 
 
+How to run:
+-notebook: open Part_A-B.ipynb and Run All
+-insights: python3 part_C.py 2025-02 HAIL   (city optional, period format YYYY-MM)
+-tests: python3 part_C.py test
+-example outputs: outputs/insights_normal.json and outputs/insights_empty.json
 -models are saved in the folder
-
+-tree based models showed a higher error rate that linear regression 
 AI tools: 
 some busniess insights we explained using AI tools 
